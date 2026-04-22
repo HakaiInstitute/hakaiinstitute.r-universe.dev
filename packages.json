@@ -1,0 +1,11 @@
+[
+    {
+        "package": "hakaiApi",
+        "url": "https://github.com/HakaiInstitute/hakai-api-client-r/",
+        "subdir": "hakaiApi"
+    },
+    {
+        "package": "gaplightr",
+        "url": "https://github.com/HakaiInstitute/gaplightr"
+    }
+]
