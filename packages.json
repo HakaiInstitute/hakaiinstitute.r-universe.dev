@@ -7,5 +7,9 @@
     {
         "package": "gaplightr",
         "url": "https://github.com/HakaiInstitute/gaplightr"
+    },
+    {
+        "package": "hydrocan",
+        "url": "https://github.com/HakaiInstitute/hydrocan"
     }
 ]
