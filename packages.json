@@ -11,5 +11,9 @@
     {
         "package": "hydrocan",
         "url": "https://github.com/HakaiInstitute/hydrocan"
+    },
+    {
+        "package": "kelpbio",
+        "url": "https://github.com/HakaiInstitute/kelpbio"
     }
 ]
