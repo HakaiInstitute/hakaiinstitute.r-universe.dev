@@ -15,5 +15,13 @@
     {
         "package": "kelpbio",
         "url": "https://github.com/HakaiInstitute/kelpbio"
+    },
+    {
+        "package": "kelpbiodata",
+        "url": "https://github.com/HakaiInstitute/kelpbiodata"
+    },
+    {
+        "package": "kelpbioshiny",
+        "url": "https://github.com/HakaiInstitute/kelpbioshiny"
     }
 ]
